@@ -47,3 +47,14 @@ npm.cmd run build
 `checks.yml` запускает независимые проверки Vitest и ESLint при Pull Request и push в main. `deploy.yml` проверяет код, собирает проект и публикует `dist` в GitHub Pages при push в main. В Settings → Pages выбран Source: GitHub Actions.
 
 При разработке использовалась публичная LLM ChatGPT.
+
+## Сценарий использования
+
+1. Запустить сервер GameTrack через Docker.
+2. Открыть приложение на GitHub Pages.
+3. Указать адрес сервера.
+4. Добавить игру в коллекцию.
+5. Изменить прогресс прохождения.
+6. Проверить обновление статистики.
+
+Адрес сервера сохраняется в localStorage.
